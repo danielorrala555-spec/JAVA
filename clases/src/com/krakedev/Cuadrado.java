@@ -1,7 +1,17 @@
 package com.krakedev;
 
 public class Cuadrado {
-	double lado;
+	private double lado;
+	
+	
+	 public double getLado() {
+		return lado;
+	}
+
+	public void setLado(double lado) {
+		this.lado = lado;
+	}
+
 	 double CalcularArea() {
 		 
 		 double area = lado * lado;

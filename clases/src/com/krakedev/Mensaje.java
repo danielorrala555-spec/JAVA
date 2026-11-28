@@ -1,17 +1,47 @@
 package com.krakedev;
 
 public class Mensaje {
+	private String saludo;
+	private String mensaje;
+	private String nombre;
+	private String apodo;
+	
+	
+	public String getSaludo() {
+		return saludo;
+	}
+	public void setSaludo(String saludo) {
+		this.saludo = saludo;
+	}
+	public String getMensaje() {
+		return mensaje;
+	}
+	public void setMensaje(String mensaje) {
+		this.mensaje = mensaje;
+	}
+	public String getNombre() {
+		return nombre;
+	}
+	public void setNombre(String nombre) {
+		this.nombre = nombre;
+	}
+	public String getApodo() {
+		return apodo;
+	}
+	public void setApodo(String apodo) {
+		this.apodo = apodo;
+	}
 	public void saludar(){
-		System.out.println("hola, como estas?");
+		System.out.println(saludo);
 		
 	}
-	public void saludarPersona( String nombre, String apodo){
+	public void saludarPersona(){
 		System.out.println("hola "+ nombre +" tu apodo es "+ apodo);
 		
 	}
 
 	public void MostrarResultado(){
-		System.out.println("Ahorita no joven, Salí al almuerzo Regreso en 15 minutos");
+		System.out.println(mensaje);
 		
 	}
 }

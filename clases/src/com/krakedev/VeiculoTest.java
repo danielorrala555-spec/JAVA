@@ -13,9 +13,9 @@ public class VeiculoTest {
 		
 		System.out.println("=========veiculo 1 asignado=======");
 		
-		v.año = "2012";
-		v.marca = "toyota";
-		v.modelo = "yaris";
+		v.setAño("2012");
+		v.setMarca("toyota");
+		v.setModelo("yaris");
 		
 		System.out.println("veiculo "+ v.año);
 		System.out.println("veiculo "+ v.marca);

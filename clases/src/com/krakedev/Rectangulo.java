@@ -1,8 +1,22 @@
 package com.krakedev;
 
 public class Rectangulo {
-	int Base;
-	int Altura;
+	private int Base;
+	private int Altura;
+	
+	public int getBase() {
+		return Base;
+	}
+	public void setBase(int base) {
+		Base = base;
+	}
+	public int getAltura() {
+		return Altura;
+	}
+	public void setAltura(int altura) {
+		Altura = altura;
+	}
+	
 	
 	int CalcularArea() {
 		

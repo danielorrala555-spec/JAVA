@@ -5,8 +5,8 @@ public class TestRectangulo {
 	public static void main(String[] args) {
 		Rectangulo r1 = new Rectangulo();
 		
-		r1.Altura = 13;
-		r1.Base = 15;
+		r1.setBase(13);
+		r1.setAltura(15);
 		
 		int ResultadoArea = r1.CalcularArea();
 		
@@ -14,8 +14,8 @@ public class TestRectangulo {
 		
 		Rectangulo r2 = new Rectangulo();
 		
-		r2.Altura = 10;
-		r2.Base = 8;
+		r2.setAltura(10);
+		r2.setBase(5);
 		
 		int ResultadoArea2 = r2.CalcularArea();
 		System.out.println("resultado 2 del area es :"+ ResultadoArea2);

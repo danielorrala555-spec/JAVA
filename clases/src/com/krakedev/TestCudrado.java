@@ -6,7 +6,7 @@ public class TestCudrado {
 		// TODO Auto-generated method stub
 		
 		Cuadrado c1 = new Cuadrado();
-		c1.lado = 17;
+		c1.setLado(17);
 		
 		 double perimetroCuadrado = c1.CalculaPerimetro();
 		 double areaCuadrado= c1.CalcularArea();
@@ -16,7 +16,7 @@ public class TestCudrado {
 		 System.out.println("el ara del cuadrado es :" + areaCuadrado);
 
 		 Cuadrado c2 = new Cuadrado();
-			c2.lado = 15;
+			c2.setLado(22);
 			
 			 double perimetroCuadrado2 = c2.CalculaPerimetro();
 			 double areaCuadrado2= c2.CalcularArea();
@@ -26,7 +26,7 @@ public class TestCudrado {
 			 System.out.println("el ara del cuadrado es :" + areaCuadrado2);
 		 
 		 Cuadrado c3 = new Cuadrado();
-				c3.lado = 5;
+				c3.setLado(5);
 				
 			 double perimetroCuadrado3 = c3.CalculaPerimetro();
 			 double areaCuadrado3= c3.CalcularArea();				 
@@ -35,6 +35,7 @@ public class TestCudrado {
 			 System.out.println(" ======================srea 3==================== ");
 			 System.out.println("el ara del cuadrado es :" + areaCuadrado3);
 
-	}
 
+	}
 }
+	
