@@ -6,6 +6,17 @@ public class Mensaje {
 	private String nombre;
 	private String apodo;
 	
+	public Mensaje(String saludo){
+		this.saludo = saludo;
+	}
+	
+	public Mensaje(String saludo, String mensaje, String nombre, String apodo){
+		this.saludo =mensaje;
+		this.mensaje = mensaje;
+		this.nombre = nombre;
+		this.apodo = apodo;
+	}
+	
 	
 	public String getSaludo() {
 		return saludo;

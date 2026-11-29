@@ -4,13 +4,17 @@ public class TestMensaje {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		Mensaje m1 = new Mensaje();
-		m1.setSaludo("hola, como estas?");
+		Mensaje m1 = new Mensaje("hola, como estas?");
+		m1.setMensaje("================mensale 1================");
+		m1.MostrarResultado();
 		m1.saludar();
-		m1.setNombre("jose");
-		m1.setApodo("la pulga");
+		Mensaje m2 = new Mensaje("","","","");
+		m2.setMensaje("================mensale 2================");
+		m2.setNombre("jose");
+		m2.setApodo("la pulga");
+		m2.MostrarResultado();
 		
-		m1.saludarPersona();
+		m2.saludarPersona();
 
 	}
 

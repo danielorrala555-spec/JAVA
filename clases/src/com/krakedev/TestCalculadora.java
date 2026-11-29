@@ -43,8 +43,7 @@ public class TestCalculadora {
 		
 		System.out.println("==============MENSAJE==============");
 		
-		Mensaje m2 = new Mensaje();
-		m2.setMensaje("Ahorita no joven, Salí al almuerzo. Regreso en 15 minutos");
+		Mensaje m2 = new Mensaje("Ahorita no joven, Salí al almuerzo. Regreso en 15 minutos");
 		m2.MostrarResultado();
 		
 		Calculadora des1 = new Calculadora();

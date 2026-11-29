@@ -3,6 +3,15 @@ package com.krakedev;
 public class Rectangulo {
 	private int Base;
 	private int Altura;
+	 
+	public Rectangulo(int base) {
+		this.Base = base;
+		
+	}
+	public Rectangulo(int base, int altura) {
+		this.Base = base;
+		this.Altura = altura;
+	}
 	
 	public int getBase() {
 		return Base;
